@@ -1,0 +1,8 @@
+build/
+.gradle
+.DS_Store
+.idea/
+lib/
+/gradle*
+!/gradle.properties
+
